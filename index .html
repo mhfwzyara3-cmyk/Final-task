@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>دور الحوسبة السحابية فى تطوير و تشغيل المنصات الالكترونيه تطبيقات الويب الحديثه</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="top-banner">
+        <h1>منصة السحابة الرقمية</h1>
+    </div>
+
+    <section class="blue-box">
+        <h2 class="box-title">رسالة الترحيب</h2>
+        <div class="row-box">
+            <button class="btn" onclick="showWelcome()">عرض رسالة الترحيب</button>
+  <button onclick="btn" onclick ="changeBackground ()=" >تغيير الخلفيه</button>     
+        </div>
+    </section>
+
+    <section class="blue-box">
+        <h2 class="box-title">التحقق من العمر</h2>
+        <div class="row-box">
+            <label class="text">العمر:</label>
+            <input type="number" id="age" placeholder="أدخل عمرك">
+        </div>
+        <div class="row-box">
+            <button class="btn" onclick="checkAge()">تحقق من العمر</button>
+        </div>
+    </section>
+
+    <div id="footer-box">
+        <h2>دور الحوسبة السحابية في تطوير وتشغيل المنصات الإلكترونية وتطبيقات الويب الحديثة</h2>
+    </div>
+
+    <section class="box">
+        <p class="center-text">مادة تطبيقات الإنترنت والمنصات الإلكترونية - تكليف التقرير البحثي الجامعي</p>
+        <p class="center-text">مريم متولي مصطفى</p>
+        <p class="center-text">2503224</p>
+        <p class="center-text">د. مها زغلول</p>
+        <p class="center-text">المجموعة: د | السكشن: 139</p>
+    </section>
+
+    <section class="blue-box">
+        <img src="Mariam.jpg" alt="صورة تعبر عن مفهوم الحوسبة السحابية وتطبيقات الويب الحديثة" class="research-img">
+        <p class="center-text">صورة تعبر عن مفهوم الحوسبة السحابية وتطبيقات الويب الحديثة</p>
+    </section>
+
+    <section class="box">
+        <h2 class="section-heading">المقدمة</h2>
+        <p class="text">
+            في ظل التطور التكنولوجي المتسارع والتحول الرقمي الشامل الذي يشهده العالم اليوم أصبحت تطبيقات الإنترنت والمنصات الإلكترونية الحجر الزاوية لمختلف القطاعات الاقتصادية والتعليمية والخدمية. ولم تعد المنصات الرقمية مجرد مواقع ويب استاتيكية تُعرض من خلالها المعلومات، بل تحولت إلى أنظمة تفاعلية معقدة تُعالج ملايين المعاملات والبيانات في الثانية الواحدة. ومع تزايد أعداد المستخدمين وتضخم حجم البيانات المتداولة واجهت البني التحتية التقليدية القائمة على الخوادم المحلية ومراكز البيانات الخاصة تحديات تشغيلية ولوجستية كبيرة، تشمل محدودية القدرة الاستيعابية، والتكلفة المرتفعة للصيانة والتحديث، وصعوبة التوسع التلقائي لمواكبة أوقات الذروة والضغط الفجائي.
+        </p>
+        <p class="text">
+            من هذا المنطلق، برزت الحوسبة السحابية (Cloud Computing) كنموذج حوسبي ثوري ومحوري يُعيد تشكيل كيفية بناء المنصات الرقمية وإدارتها وتطويرها. تتيح الحوسبة السحابية الوصول الفوري والمدار عبر شبكة الإنترنت إلى بيئة مشتركة من الموارد الحاسوبية القابلة للتهيئة مثل الخوادم الافتراضية، وسعات التخزين العملاقة، وقواعد البيانات الموزعة، والشبكات، وذلك وفق نموذج الدفع حسب الاستخدام (Pay-as-you-go). يهدف هذا التقرير الشامل إلى دراسة دور الحوسبة السحابية في دعم وتطوير تطبيقات الويب والمنصات الإلكترونية الحديثة، مع استعراض مفصل لنماذج تقديم الخدمات السحابية، وأبرز المزايا والخصائص الهندسية والأمثلة التطبيقية والعملية من الواقع المعاصر.
+        </p>
+    </section>
+
+    <section class="box">
+        <h2 class="section-heading">الموضوع</h2>
+
+        <h3 class="text"><b>أولاً: مفهوم الحوسبة السحابية وآلية عملها الهندسي</b></h3>
+        <p class="text">
+            تُعرَّف الحوسبة السحابية وفقًا للمعهد الوطني للمعايير والتكنولوجيا (NIST) بأنها نموذج كفء لتمكين الوصول الشبكي المريح والمطلوب في أي وقت إلى مجموعة مشاركة من الموارد الحاسوبية القابلة للتهيئة والتي يمكن توفيرها وإطلاقها بأقل جهد إداري أو تفاعل مع مزود الخدمة. تعتمد آلية العمل السحابية على مفهوم التجريد (Abstraction) والافتراضية (Virtualization)، حيث يتم تجميع الموارد المادية من سيرفرات وأجهزة تخزين في مراكز بيانات ضخمة وموزعة جغرافياً، ثم تقسيمها افتراضياً وتزويد المنصات الإلكترونية بها بحسب الحاجة الفعلية.
+        </p>
+
+        <h3 class="text"><b>ثانياً: نماذج الخدمات السحابية المعتمدة في المنصات الإلكترونية</b></h3>
+        <p class="text">1- البنية التحتية كخدمة (Infrastructure as a Service – IaaS): يوفر هذا النموذج للمطورين والمؤسسات الوصول المباشر إلى البنية التحتية الأساسية مثل الخوادم الافتراضية، مساحات التخزين، والشبكات (مثال: Amazon EC2, Google Compute Engine, Microsoft Azure VMs).</p>
+        <p class="text">2- المنصة كخدمة (Platform as a Service – PaaS): يقدم هذا النموذج بيئة متكاملة جاهزة لتطوير واختبار ونشر تطبيقات الويب حيث يتولى مزود الخدمة إدارة السيرفرات ونظم التشغيل والتحديثات (مثال: Google App Engine, Heroku, AWS Elastic Beanstalk).</p>
+        <p class="text">3- البرمجيات كخدمة (Software as a Service – SaaS): يوفر تطبيقات برمجية جاهزة للعمل والاستخدام المباشر للمستخدم النهائي أو المؤسسة عبر المتصفح دون الحاجة لتثبيت أي برامج محلياً (مثال: Google Workspace, Microsoft 365, Salesforce).</p>
+
+        <!-- الجدول الأول: مقارنة نماذج الخدمات السحابية -->
+        <table class="styled-table">
+            <thead>
+                <tr>
+                    <th>النموذج</th>
+                    <th>ما يوفّره المزوّد</th>
+                    <th>مسؤولية المطور / المستخدم</th>
+                    <th>أمثلة شائعة</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><b>IaaS</b></td>
+                    <td>خوادم افتراضية، شبكات، وتخزين أساسي.</td>
+                    <td>إدارة نظام التشغيل، بيئة التشغيل، والتطبيقات والبيانات.</td>
+                    <td>Amazon EC2, Google Compute Engine, Azure VMs</td>
+                </tr>
+                <tr>
+                    <td><b>PaaS</b></td>
+                    <td>بنية تحتية + نظام تشغيل وأدوات تطوير ونشر جاهزة.</td>
+                    <td>كتابة الكود وإدارة التطبيقات والبيانات فقط.</td>
+                    <td>Google App Engine, Heroku, AWS Elastic Beanstalk</td>
+                </tr>
+                <tr>
+                    <td><b>SaaS</b></td>
+                    <td>تطبيق كامل جاهز للتشغيل والصيانة والتحديث.</td>
+                    <td>استخدام التطبيق وإدارة البيانات والمستخدمين فقط.</td>
+                    <td>Google Workspace, Microsoft 365, Salesforce</td>
+                </tr>
+            </tbody>
+        </table>
+
+        <h3 class="text"><b>ثالثاً: المزايا والخصائص الاستراتيجية للحوسبة السحابية</b></h3>
+        <p class="text">1- قابلية التوسع المرنة والتلقائية (Scalability &amp; Auto-Scaling): تستطيع المنصة التكيف فورياً مع التغيرات في عدد الزوار، حيث تتوسع الموارد تلقائياً في أوقات الذروة، ثم تتقلص عند انخفاض الحركة، مما يمنع بطء أو سقوط الموقع.</p>
+        <p class="text">2- الموثوقية واستمرارية الخدمة (High Availability &amp; Redundancy): تضمن الشركات المزودة للسحابة توفير نسخ احتياطية وموزعة عبر عدة مراكز بيانات عالمية، مما يضمن استمرارية عمل المنصة بنسبة تصل إلى 99.99%.</p>
+        <p class="text">3- جدوى التكلفة والترشيد المالي (Cost Efficiency &amp; OpEx Model): التحول من النفقات الرأسمالية الضخمة (CapEx) لشراء السيرفرات إلى النموذج التشغيلي (OpEx) القائم على الدفع مقابل الاستهلاك الفعلي فقط.</p>
+        <p class="text">4- الأمان العالي والتوافق الرقمي (Security &amp; Compliance): تطبيق أعلى معايير التشفير للأجهزة والبيانات أثناء النقل والتخزين بالحماية من هجمات الحرمان من الخدمة الموزعة (DDoS).</p>
+
+        <h3 class="text"><b>رابعاً: دراسة حالات وأمثلة تطبيقية واقعية</b></h3>
+        <p class="text">منصة البث الرقمي Netflix: تعتمد المنصة كلياً على خدمات أمازون السحابية (AWS) لمعالجة وتخزين وبث ملايين الساعات من الفيديو يومياً لأكثر من 200 مليون مشترك حول العالم.</p>
+        <p class="text">منصات التجارة الإلكترونية مثل Amazon و Shopify: تعتمد على السحابة لمعالجة ملايين المعاملات المالية المزامنة وإدارة المخزون أثناء مواسم العروض الضخمة (مثل الجمعة البيضاء) دون سقوط الموقع.</p>
+    </section>
+
+    <section class="box">
+        <h2 class="section-heading">الخاتمة</h2>
+        <p class="text">
+            تُعد الحوسبة السحابية ركيزة أساسية في بناء وتشغيل المنصات الإلكترونية وتطبيقات الويب الحديثة لما توفره من مرونة عالية، وتوسع تلقائي، وموثوقية مستمرة، وتوفير في التكاليف التشغيلية مقارنة بالخوادم التقليدية، مما يمكّن المؤسسات من تقديم خدمات رقمية متطورة وآمنة لملايين المستخدمين حول العالم.
+        </p>
+    </section>
+
+    <section class="box">
+        <h2 class="section-heading">المراجع</h2>
+        <p class="text">- Mell, P., &amp; Grance, T. (2011). The NIST Definition of Cloud Computing. National Institute of Standards and Technology (NIST), Special Publication 800-145.</p>
+        <p class="text">- Buyya, R., Vecchiola, C., &amp; Selvi, S. T. (2013). Mastering Cloud Computing: Foundations and Applications Programming. Morgan Kaufmann / Elsevier.</p>
+        <p class="text">- Amazon Web Services (AWS). (2023). Overview of Amazon Web Services &amp; Cloud Concepts. AWS Whitepapers &amp; Documentation.</p>
+        <p class="text">- Tanenbaum, A. S., &amp; Van Steen, M. (2017). Distributed Systems: Principles and Paradigms. CreateSpace Independent Publishing Platform.</p>
+    </section>
+
+    <script>
+        function showWelcome() {
+            alert("أهلاً بك في بحث الحوسبة السحابية - منصة السحابة الرقمية");
+        }
+  
+        function checkAge() {
+            let age = Number(document.getElementById("age").value);
+            if (age >= 18) {
+                alert("يمكنك الدخول");
+            } else {
+                alert("عذراً، ممنوع");
+            }
+        }
+    </script>
+
+</body>
+</html>
